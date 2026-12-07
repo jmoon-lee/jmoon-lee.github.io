@@ -89,7 +89,7 @@ publication_category:
   conferences:
     title: Conference Publications
   preprints:
-    title: Preprints and Submitted Manuscripts
+    title: Preprints and Manuscripts
 
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
 breadcrumbs              : false # true, false (default)

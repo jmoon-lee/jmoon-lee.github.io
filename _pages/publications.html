@@ -17,8 +17,8 @@ author_profile: true
     {% for post in entries %}
       <p>
         <span class="publication-number">{{ forloop.rindex }}.</span>
-        {% if post.author_role == "corresponding" %}<sup>*</sup>{% assign has_corresponding = true %}{% endif %}
-        {% if post.author_role == "first" %}<sup>†</sup>{% assign has_first = true %}{% endif %}
+        {% if post.author_role == "corresponding" %}{% assign has_corresponding = true %}{% endif %}
+        {% if post.author_role == "first" %}{% assign has_first = true %}{% endif %}
         {{ post.citation }}
         {% if post.paperurl != "" %}<a href="{{ post.paperurl | escape }}" target="_blank" rel="noopener noreferrer">[link]</a>{% endif %}
       </p>
